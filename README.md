@@ -7,3 +7,5 @@ Clone this repository and run the script:
 ```bash
 git clone https://github.com/18felix-au/cli-todo-py.git
 ```
+
+*Initialized by app-admin-86 workspace automation.*
